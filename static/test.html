@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hamburger Test</title>
+  <style>
+    body {
+      font-family: sans-serif;
+    }
+    .menu-toggle {
+      font-size: 2rem;
+      cursor: pointer;
+    }
+    .nav-list {
+      display: none;
+      flex-direction: column;
+      background: #eee;
+      padding: 1rem;
+    }
+    .nav-list.open {
+      display: flex;
+    }
+    .nav-item a {
+      display: block;
+      padding: 0.5rem 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <button class="menu-toggle">☰</button>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="#">Home</a></li>
+      <li class="nav-item"><a href="#">Categories</a></li>
+      <li class="nav-item"><a href="#">ENG</a></li>
+    </ul>
+  </header>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const toggle = document.querySelector('.menu-toggle');
+      const navList = document.querySelector('.nav-list');
+      toggle.addEventListener('click', () => {
+        navList.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Kar Consulting</title>
+        <link>http://localhost:1313/zh-tw/</link>
+        <description>Recent content on Kar Consulting</description>
+        <generator>Hugo</generator>
+        <language>zh-tw</language>
+        <lastBuildDate>Mon, 15 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/zh-tw/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>香港零售業人力資源壓力：招聘延誤與薪酬結構如何影響2026人才策略</title>
+            <link>http://localhost:1313/zh-tw/the-cost-of-waiting/</link>
+            <pubDate>Mon, 15 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/the-cost-of-waiting/</guid>
+            <description>香港零售業正面對雙重人力資源挑戰：招聘週期愈來愈長，以及薪酬結構在不同市場層次出現明顯分歧。奢侈品職位招聘時間較長，而薪酬模式差異亦愈來愈大。文化與全方位福利（Total Rewards）已成為留才的關鍵。</description>
+        </item>
+        <item>
+            <title>香港零售業 2026：人才投資回報與勞動成本壓力的平衡</title>
+            <link>http://localhost:1313/zh-tw/hk-retail-talent-costs-2026/</link>
+            <pubDate>Fri, 05 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/hk-retail-talent-costs-2026/</guid>
+            <description>香港零售業在 2026 年面臨雙重挑戰：勞動成本持續上升，同時人才投資成為推動增長的關鍵。本文結合最新數據，探討如何在成本壓力與人才投資之間取得平衡。</description>
+        </item>
+        <item>
+            <title>2026 年香港零售業的勞動成本與最低工資壓力</title>
+            <link>http://localhost:1313/zh-tw/labour-costs-and-minimum-wage-pressures-2026/</link>
+            <pubDate>Tue, 02 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/labour-costs-and-minimum-wage-pressures-2026/</guid>
+            <description>踏入 2026 年，香港零售業面對勞動成本上升、最低工資調整與租金壓力。領導層必須在轉型疲勞與人力資源策略之間找到平衡。</description>
+        </item>
+        <item>
+            <title>2026 香港零售市場展望：人才需求與薪酬走勢</title>
+            <link>http://localhost:1313/zh-tw/hong-kong-retail-forecast-2026/</link>
+            <pubDate>Mon, 01 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/hong-kong-retail-forecast-2026/</guid>
+            <description>踏入2026年，香港零售業既有挑戰亦有機遇。電商與體驗式零售持續推動人才需求與薪酬增長；奢侈品則集中於旗艦店與VIP服務；大眾零售及快速消費品則保持穩健。</description>
+        </item>
+    </channel>
+</rss>

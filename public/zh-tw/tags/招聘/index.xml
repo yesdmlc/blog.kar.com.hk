@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>招聘 on Kar Consulting</title>
+        <link>http://localhost:1313/zh-tw/tags/%E6%8B%9B%E8%81%98/</link>
+        <description>Recent content in 招聘 on Kar Consulting</description>
+        <generator>Hugo</generator>
+        <language>zh-tw</language>
+        <lastBuildDate>Mon, 15 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/zh-tw/tags/%E6%8B%9B%E8%81%98/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>香港零售業人力資源壓力：招聘延誤與薪酬結構如何影響2026人才策略</title>
+            <link>http://localhost:1313/zh-tw/the-cost-of-waiting/</link>
+            <pubDate>Mon, 15 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/the-cost-of-waiting/</guid>
+            <description>香港零售業正面對雙重人力資源挑戰：招聘週期愈來愈長，以及薪酬結構在不同市場層次出現明顯分歧。奢侈品職位招聘時間較長，而薪酬模式差異亦愈來愈大。文化與全方位福利（Total Rewards）已成為留才的關鍵。</description>
+        </item>
+    </channel>
+</rss>

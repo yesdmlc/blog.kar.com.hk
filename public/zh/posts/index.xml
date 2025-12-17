@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Posts on Kar Consulting Blog</title>
+        <link>http://localhost:1313/zh/posts/</link>
+        <description>Recent content in Posts on Kar Consulting Blog</description>
+        <generator>Hugo</generator>
+        <language>zh</language>
+        <lastBuildDate>Mon, 15 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/zh/posts/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>香港零售業人力資源壓力：招聘延誤與薪酬結構如何影響2026人才策略</title>
+            <link>http://localhost:1313/zh/posts/the-cost-of-waiting/</link>
+            <pubDate>Mon, 15 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh/posts/the-cost-of-waiting/</guid>
+            <description>香港零售業正面對雙重人力資源挑戰：招聘週期愈來愈長，以及薪酬結構在不同市場層次出現明顯分歧。奢侈品職位招聘時間較長，而薪酬模式差異亦愈來愈大。文化與全方位福利（Total Rewards）已成為留才的關鍵。</description>
+        </item>
+        <item>
+            <title>神秘顧客服務的未來：2025年之後的趨勢</title>
+            <link>http://localhost:1313/zh/posts/post-1/</link>
+            <pubDate>Sat, 13 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh/posts/post-1/</guid>
+            <description>顧客體驗（CX）的世界不斷變化，受到顧客期望演進與快速技術進步的推動。</description>
+        </item>
+        <item>
+            <title>健身產業神秘顧客服務宣布2025年度卓越人物</title>
+            <link>http://localhost:1313/zh/posts/post-2/</link>
+            <pubDate>Wed, 10 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh/posts/post-2/</guid>
+            <description>健身產業神秘顧客服務宣布 Snap Fitness West Ipswich 的俱樂部經理 Sammy Barnes 榮獲2025年度「Top Gun」。</description>
+        </item>
+        <item>
+            <title>2026年值得效仿的12個優質顧客服務案例</title>
+            <link>http://localhost:1313/zh/posts/post-3/</link>
+            <pubDate>Sun, 07 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh/posts/post-3/</guid>
+            <description>零售顧客服務是指在實體店、線上或電話中為顧客提供支持與協助。</description>
+        </item>
+        <item>
+            <title>2026 香港零售市場展望：人才需求與薪酬走勢</title>
+            <link>http://localhost:1313/zh/posts/hong-kong-retail-forecast-2026/</link>
+            <pubDate>Mon, 01 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh/posts/hong-kong-retail-forecast-2026/</guid>
+            <description>踏入2026年，香港零售業既有挑戰亦有機遇。電商與體驗式零售持續推動人才需求與薪酬增長；奢侈品則集中於旗艦店與VIP服務；大眾零售及快速消費品則保持穩健。</description>
+        </item>
+    </channel>
+</rss>

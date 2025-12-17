@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>人才投資 on Kar Consulting</title>
+        <link>http://localhost:1313/zh-tw/tags/%E4%BA%BA%E6%89%8D%E6%8A%95%E8%B3%87/</link>
+        <description>Recent content in 人才投資 on Kar Consulting</description>
+        <generator>Hugo</generator>
+        <language>zh-tw</language>
+        <lastBuildDate>Fri, 05 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/zh-tw/tags/%E4%BA%BA%E6%89%8D%E6%8A%95%E8%B3%87/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>香港零售業 2026：人才投資回報與勞動成本壓力的平衡</title>
+            <link>http://localhost:1313/zh-tw/hk-retail-talent-costs-2026/</link>
+            <pubDate>Fri, 05 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/hk-retail-talent-costs-2026/</guid>
+            <description>香港零售業在 2026 年面臨雙重挑戰：勞動成本持續上升，同時人才投資成為推動增長的關鍵。本文結合最新數據，探討如何在成本壓力與人才投資之間取得平衡。</description>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Labour Market on Kar Consulting</title>
+        <link>http://localhost:1313/tags/labour-market/</link>
+        <description>Recent content in Labour Market on Kar Consulting</description>
+        <generator>Hugo</generator>
+        <language>en</language>
+        <lastBuildDate>Tue, 02 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/tags/labour-market/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>Labour Costs and Minimum Wage Pressures on Hong Kong Retail in 2026</title>
+            <link>http://localhost:1313/labour-costs-and-minimum-wage-pressures-2026/</link>
+            <pubDate>Tue, 02 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/labour-costs-and-minimum-wage-pressures-2026/</guid>
+            <description>Hong Kong retailers in 2026 face rising labour costs, minimum wage adjustments, and persistent rental pressures. Leaders must balance transformation fatigue with smarter HR strategies.</description>
+        </item>
+    </channel>
+</rss>

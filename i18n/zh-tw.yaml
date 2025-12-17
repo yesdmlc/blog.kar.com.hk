@@ -1,0 +1,86 @@
+# UI strings
+alert_caution:
+    other: "警告"
+
+alert_important:
+    other: "重要"
+
+alert_note:
+    other: "補充"
+
+alert_tip:
+    other: "提示"
+
+alert_warning:
+    other: "注意"
+
+author:
+  other: "作者："
+
+breadcrumbs:
+    other: "目前位置"
+
+code_copied:
+    other: "📋 已拷貝！"
+
+code_copy:
+    other: "拷貝"
+
+draft:
+  other: "草稿"
+
+entry_count:
+    other: "條目數量："
+
+entry_link_aria:
+    other: "前往閱讀「{{ .Title }}」"
+
+feature_entries:
+    other: "精選"
+
+heading_link_label:
+    other: "直達此段的連結"
+
+home:
+    other: "首頁"
+
+next_entry:
+    other: "前一則"
+
+next_page:
+    other: "下一頁"
+
+prev_entry:
+    other: "後一則"
+
+prev_page:
+    other: "上一頁"
+
+read_time:
+    one: "閱讀時間：1 分"
+    other: "閱讀時間：{{ .Count }} 分"
+
+share_btn_aria:
+    other: "在 {{ .Provider }} 分享「{{ .Title }}」"
+
+share_btn_title:
+    other: "分享到 {{ .Provider }}"
+
+toc:
+    other: "目次"
+
+translations:
+    other: "多語版本："
+
+view_archives:
+    other: "查看過往內容"
+
+words:
+    one: "字"
+    other: "{{ .Count }} 字"
+
+share_label:
+  other: "分享這篇文章"
+
+categories:
+  other: "分類 ▾"

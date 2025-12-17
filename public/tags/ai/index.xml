@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>AI on Kar Consulting</title>
+        <link>http://localhost:1313/tags/ai/</link>
+        <description>Recent content in AI on Kar Consulting</description>
+        <generator>Hugo</generator>
+        <language>en</language>
+        <lastBuildDate>Sat, 13 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/tags/ai/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>The Future of Mystery Shopping: Trends Beyond 2025</title>
+            <link>http://localhost:1313/the-future-of-mystery-shopping-trends-beyond-2025/</link>
+            <pubDate>Sat, 13 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/the-future-of-mystery-shopping-trends-beyond-2025/</guid>
+            <description>The world of customer experience (CX) is constantly changing, driven by evolving customer expectations and rapid technological advancements.</description>
+        </item>
+    </channel>
+</rss>

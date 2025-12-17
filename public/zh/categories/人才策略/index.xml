@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>人才策略 on Kar Consulting Blog</title>
+        <link>http://localhost:1313/zh/categories/%E4%BA%BA%E6%89%8D%E7%AD%96%E7%95%A5/</link>
+        <description>Recent content in 人才策略 on Kar Consulting Blog</description>
+        <generator>Hugo</generator>
+        <language>zh</language>
+        <lastBuildDate>Mon, 15 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/zh/categories/%E4%BA%BA%E6%89%8D%E7%AD%96%E7%95%A5/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>香港零售業人力資源壓力：招聘延誤與薪酬結構如何影響2026人才策略</title>
+            <link>http://localhost:1313/zh/posts/the-cost-of-waiting/</link>
+            <pubDate>Mon, 15 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh/posts/the-cost-of-waiting/</guid>
+            <description>香港零售業正面對雙重人力資源挑戰：招聘週期愈來愈長，以及薪酬結構在不同市場層次出現明顯分歧。奢侈品職位招聘時間較長，而薪酬模式差異亦愈來愈大。文化與全方位福利（Total Rewards）已成為留才的關鍵。</description>
+        </item>
+        <item>
+            <title>2026 香港零售市場展望：人才需求與薪酬走勢</title>
+            <link>http://localhost:1313/zh/posts/hong-kong-retail-forecast-2026/</link>
+            <pubDate>Mon, 01 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh/posts/hong-kong-retail-forecast-2026/</guid>
+            <description>踏入2026年，香港零售業既有挑戰亦有機遇。電商與體驗式零售持續推動人才需求與薪酬增長；奢侈品則集中於旗艦店與VIP服務；大眾零售及快速消費品則保持穩健。</description>
+        </item>
+    </channel>
+</rss>

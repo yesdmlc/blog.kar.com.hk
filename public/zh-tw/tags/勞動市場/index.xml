@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>勞動市場 on Kar Consulting</title>
+        <link>http://localhost:1313/zh-tw/tags/%E5%8B%9E%E5%8B%95%E5%B8%82%E5%A0%B4/</link>
+        <description>Recent content in 勞動市場 on Kar Consulting</description>
+        <generator>Hugo</generator>
+        <language>zh-tw</language>
+        <lastBuildDate>Tue, 02 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/zh-tw/tags/%E5%8B%9E%E5%8B%95%E5%B8%82%E5%A0%B4/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>2026 年香港零售業的勞動成本與最低工資壓力</title>
+            <link>http://localhost:1313/zh-tw/labour-costs-and-minimum-wage-pressures-2026/</link>
+            <pubDate>Tue, 02 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/labour-costs-and-minimum-wage-pressures-2026/</guid>
+            <description>踏入 2026 年，香港零售業面對勞動成本上升、最低工資調整與租金壓力。領導層必須在轉型疲勞與人力資源策略之間找到平衡。</description>
+        </item>
+    </channel>
+</rss>

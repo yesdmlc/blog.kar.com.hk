@@ -1,0 +1,13 @@
+<p class="share-label">{{ i18n "share_label" }}</p>
+<div class="share-buttons">
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink }}" 
+     target="_blank" rel="noopener noreferrer" class="share-icon facebook" aria-label="Share on Facebook"></a>
+  <a href="https://www.linkedin.com/shareArticle?url={{ .Permalink }}" 
+     target="_blank" rel="noopener noreferrer" class="share-icon linkedin" aria-label="Share on LinkedIn"></a>
+  <a href="https://wa.me/?text={{ .Permalink }}" 
+     target="_blank" rel="noopener noreferrer" class="share-icon whatsapp" aria-label="Share on WhatsApp"></a>
+  <a href="mailto:?subject={{ .Title }}&body={{ .Permalink }}" 
+     target="_blank" rel="noopener noreferrer" class="share-icon email" aria-label="Share via Email"></a>
+  <button onclick="navigator.clipboard.writeText('{{ .Permalink }}')" 
+     class="share-icon copy" aria-label="Copy link"></button>
+</div>

@@ -1,0 +1,71 @@
+{{ define "main" }}
+<main class="page-content">
+  <article class="post-article">
+    {{ with .Params.featured_image }}
+    <div class="post-featured-wrap">
+      <img src="{{ . }}" alt="{{ $.Title }}" class="post-featured" />
+    </div>
+    {{ end }}
+
+    <!-- Title -->
+    <h1 class="post-title">{{ .Title }}</h1>
+
+    <!-- Meta -->
+    <div class="single-post-meta">
+      {{ with .Params.author }}
+      {{ $a := index site.Data.authors . }}
+      <span class="single-post-author">by {{ $a.name }}</span>
+      {{ end }}
+
+      <span class="single-post-date">{{ .Date.Format "Jan 2, 2006" }}</span>
+
+      {{ with .Params.categories }}
+      <span class="single-post-categories">
+        {{ range $i, $cat := . }}
+        {{ if $i }}, {{ end }}
+        {{ $term := site.GetPage (printf "/categories/%s" $cat) }}
+        {{ with $term }}
+        <a href="{{ .RelPermalink }}">
+          {{ i18n $cat | default (humanize $cat | title) }}
+        </a>
+        {{ end }}
+        {{ end }}
+      </span>
+      {{ end }}
+
+    </div>
+
+
+    <!-- Body -->
+    <div class="post-body">
+      {{ .Content }}
+    </div>
+  </article>
+
+  <div class="single-post-tags">
+    <span>Tags:</span>
+    {{ with .Params.tags }}
+    {{ range $i, $tag := . }}
+    <a href="/tags/{{ $tag | urlize }}">{{ $tag }}</a>
+    {{ end }}
+    {{ end }}
+  </div>
+
+  <!-- Extras below the article -->
+  <div class="post-meta-grid">
+    <div class="author-block">
+      {{ partial "author.html" . }}
+    </div>
+    <div class="share-block">
+      {{ partial "share.html" . }}
+    </div>
+  </div>
+
+  <p class="cta-banner">Have questions or want to discuss further?</p>
+  <div class="cta-inline">
+    <a href="/contact/">Get in touch</a>
+  </div>
+
+  {{ partial "related.html" . }}
+</main>
+{{ end }}

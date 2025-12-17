@@ -1,0 +1,12 @@
+{{ $a := index site.Data.authors .Params.author }}
+<div class="author-bio">
+  <h4>About the Author</h4>
+  <div class="author-block">
+    <img src="{{ $a.image }}" alt="{{ $a.name }}" class="author-avatar">
+    <div class="author-info">
+      <p class="author-name">{{ $a.name }}</p>
+      <p class="author-role">{{ $a.role }}</p>
+      <p class="author-profile">{{ $a.bio }}</p>
+    </div>
+  </div>
+</div>

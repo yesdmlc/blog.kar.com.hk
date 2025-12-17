@@ -1,0 +1,29 @@
+{{ define "main" }}
+<main class="homepage">
+  <!-- Post list -->
+  <ul class="post-list">
+    {{ range first 6 (where (where (where (sort .Site.Pages.ByDate.Reverse) "Section" "posts") "Kind" "page") "Draft"
+    false) }}
+    <li>
+      <a href="{{ .RelPermalink }}" class="post-item">
+        {{ with .Params.featured_image }}
+        <img src="{{ . }}" alt="{{ $.Title }}" class="post-thumb" />
+        {{ end }}
+        <h2 class="home-post-title">{{ .Title }}</h2>
+        {{ with .Params.author }}
+        {{ $a := index site.Data.authors . }}
+        {{ with $a }}
+        <p class="post-author">By {{ .name }}</p>
+        {{ end }}
+        {{ end }}
+        {{ with .Summary }}
+        <p class="post-summary">{{ . }}</p>
+        {{ end }}
+        <p class="post-date">{{ .Date.Format "Jan 2, 2006" }}</p>
+      </a>
+    </li>
+    {{ end }}
+  </ul>
+
+</main>
+{{ end }}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Tags on Kar Consulting</title>
+        <link>http://localhost:1313/zh-tw/tags/</link>
+        <description>Recent content in Tags on Kar Consulting</description>
+        <generator>Hugo</generator>
+        <language>zh-tw</language>
+        <lastBuildDate>Mon, 15 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/zh-tw/tags/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>招聘</title>
+            <link>http://localhost:1313/zh-tw/tags/%E6%8B%9B%E8%81%98/</link>
+            <pubDate>Mon, 15 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/tags/%E6%8B%9B%E8%81%98/</guid>
+            <description></description>
+        </item>
+        <item>
+            <title>零售人力資源</title>
+            <link>http://localhost:1313/zh-tw/tags/%E9%9B%B6%E5%94%AE%E4%BA%BA%E5%8A%9B%E8%B3%87%E6%BA%90/</link>
+            <pubDate>Mon, 15 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/tags/%E9%9B%B6%E5%94%AE%E4%BA%BA%E5%8A%9B%E8%B3%87%E6%BA%90/</guid>
+            <description></description>
+        </item>
+        <item>
+            <title>薪酬趨勢</title>
+            <link>http://localhost:1313/zh-tw/tags/%E8%96%AA%E9%85%AC%E8%B6%A8%E5%8B%A2/</link>
+            <pubDate>Mon, 15 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/tags/%E8%96%AA%E9%85%AC%E8%B6%A8%E5%8B%A2/</guid>
+            <description></description>
+        </item>
+        <item>
+            <title>人才投資</title>
+            <link>http://localhost:1313/zh-tw/tags/%E4%BA%BA%E6%89%8D%E6%8A%95%E8%B3%87/</link>
+            <pubDate>Fri, 05 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/tags/%E4%BA%BA%E6%89%8D%E6%8A%95%E8%B3%87/</guid>
+            <description></description>
+        </item>
+        <item>
+            <title>勞動成本</title>
+            <link>http://localhost:1313/zh-tw/tags/%E5%8B%9E%E5%8B%95%E6%88%90%E6%9C%AC/</link>
+            <pubDate>Fri, 05 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/tags/%E5%8B%9E%E5%8B%95%E6%88%90%E6%9C%AC/</guid>
+            <description></description>
+        </item>
+        <item>
+            <title>勞動市場</title>
+            <link>http://localhost:1313/zh-tw/tags/%E5%8B%9E%E5%8B%95%E5%B8%82%E5%A0%B4/</link>
+            <pubDate>Tue, 02 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/tags/%E5%8B%9E%E5%8B%95%E5%B8%82%E5%A0%B4/</guid>
+            <description></description>
+        </item>
+        <item>
+            <title>零售市場</title>
+            <link>http://localhost:1313/zh-tw/tags/%E9%9B%B6%E5%94%AE%E5%B8%82%E5%A0%B4/</link>
+            <pubDate>Tue, 02 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh-tw/tags/%E9%9B%B6%E5%94%AE%E5%B8%82%E5%A0%B4/</guid>
+            <description></description>
+        </item>
+    </channel>
+</rss>

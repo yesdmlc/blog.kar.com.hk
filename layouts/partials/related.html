@@ -1,0 +1,25 @@
+{{ $related := .Site.RegularPages.Related . | first 3 }}
+<section class="related-posts mt-8">
+  <h3 class="related-title">Related Posts</h3>
+  <ul class="related-grid">
+    {{ range $related }}
+      <li>
+        <a href="{{ .RelPermalink }}" class="post-item related-card">
+          {{ with .Params.featured_image }}
+            <img src="{{ . }}" alt="{{ $.Title }}" class="related-thumb" />
+          {{ end }}
+          <h2 class="related-title-small">{{ .Title }}</h2>
+          <p class="related-date">{{ .Date.Format "Jan 2, 2006" }}</p>
+        </a>
+      </li>
+    {{ end }}
+
+    <!-- Fillers to keep grid balanced -->
+    {{ $count := len $related }}
+    {{ if lt $count 3 }}
+      {{ range seq (sub 3 $count) }}
+        <li><div class="post-item related-card filler"></div></li>
+      {{ end }}
+    {{ end }}
+  </ul>
+</section>

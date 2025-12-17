@@ -1,0 +1,44 @@
+<header class="site-header">
+  <nav class="site-nav">
+    <div class="header-inner flex justify-between items-center w-full">
+      <!-- Logo -->
+      <a href="/" class="logo-link flex items-center">
+        <img src="/images/logo-kar-header-2x.png"
+          srcset="/images/logo-kar-mobile-2x.png 600w, /images/logo-kar-header-2x.png 1200w"
+          alt="Kar Consulting Logo"
+          class="logo-image">
+        <span class="logo-text ml-2">
+          <span class="kar">Kar</span>
+          <span class="consulting">Consulting</span>
+        </span>
+      </a>
+
+      <!-- Hamburger button -->
+      <button class="menu-toggle">☰</button>
+
+      <!-- Navigation list -->
+      <ul class="nav-list">
+        <li class="nav-item"><a href="{{ relLangURL "/" }}">{{ i18n "home" }}</a></li>
+        <li class="nav-item">
+          <a class="nav-link">{{ i18n "categories" }}</a>
+          <ul class="nav-submenu">
+            {{ range $name, $taxonomy := .Site.Taxonomies.categories }}
+            <li><a href="{{ relLangURL (printf "/categories/%s/" $name) }}">{{ i18n $name | default $name }}</a></li>
+            {{ end }}
+          </ul>
+        </li>
+        <!-- Language switcher -->
+{{ range .AllTranslations }}
+  {{ if ne .Lang $.Lang }}
+    <li class="nav-item">
+      <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">
+        {{ if eq .Lang "en" }}ENG{{ else }}中文{{ end }}
+      </a>
+    </li>
+  {{ end }}
+{{ end }}
+
+      </ul>
+    </div>
+  </nav>
+</header>

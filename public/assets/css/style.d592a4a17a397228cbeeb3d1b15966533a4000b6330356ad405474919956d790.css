@@ -1,0 +1,2032 @@
+/*!
+ * Neso v0.1.0 (https://github.com/babeneso/hugo-neso/)
+ * Copyright (c) 2025 babeneso
+ * Licensed under MIT (https://github.com/babeneso/hugo-neso/blob/main/LICENSE)
+ */
+
+/* Tailwind base layers */
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+/* ! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com */
+/*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+::before,
+::after {
+  --tw-content: '';
+}
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+/*
+Remove the default font size and weight for headings.
+*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+/*
+Add the correct font weight in Edge and Safari.
+*/
+b,
+strong {
+  font-weight: bolder;
+}
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+/*
+Add the correct font size in all browsers.
+*/
+small {
+  font-size: 80%;
+}
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+sub {
+  bottom: -0.25em;
+}
+sup {
+  top: -0.5em;
+}
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+button,
+select {
+  text-transform: none;
+}
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+:-moz-focusring {
+  outline: auto;
+}
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+progress {
+  vertical-align: baseline;
+}
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+/*
+Add the correct display in Chrome and Safari.
+*/
+summary {
+  display: list-item;
+}
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+legend {
+  padding: 0;
+}
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+/*
+Prevent resizing textareas horizontally by default.
+*/
+textarea {
+  resize: vertical;
+}
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+input::-moz-placeholder, textarea::-moz-placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+/*
+Set the default cursor for buttons.
+*/
+button,
+[role="button"] {
+  cursor: pointer;
+}
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+:root {
+    --color-dark-brown: #3F3D36;
+    --color-gold-brown: #AC9C79;
+    --color-light-brown: #D8D2C0;
+    --color-card-light: #EDE9DF;
+
+    --neso-fg0: var(--color-dark-brown);
+    --neso-bg0: var(--color-light-brown);
+    --neso-bg3: #ffffff;
+    --neso-bg4: var(--color-card-light);
+    --neso-deco1: var(--color-gold-brown);
+    --neso-deco2: #b0a58a;
+    --neso-fg1: #555555;
+    --neso-fg2: #777777;
+    --neso-fg3: #999999;
+
+    --neso-accent: var(--neso-deco1);
+    --neso-accent-dark: #8c7a55;
+  }
+[data-color-scheme="dark"] {
+    --color-dark-brown: #EAE6DA;
+    --color-gold-brown: #D1B97A;
+    --color-light-brown: #1C1B18;
+
+    --neso-fg0: var(--color-dark-brown);
+    --neso-bg0: var(--color-light-brown);
+    --neso-bg3: #2A2925;
+    --neso-bg4: #33302A;
+    --neso-deco1: var(--color-gold-brown);
+    --neso-deco2: #444444;
+    --neso-fg1: #cccccc;
+    --neso-fg2: #bbbbbb;
+    --neso-fg3: #999999;
+
+    --neso-accent: var(--neso-deco1);
+    --neso-accent-dark: #a68b4f;
+  }
+.container {
+  width: 100%;
+}
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
+.color-scheme-control li.active { color: var(--neso-fg0); background-color: var(--neso-bg3);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+.pointer-events-none {
+  pointer-events: none;
+}
+.visible {
+  visibility: visible;
+}
+.invisible {
+  visibility: hidden;
+}
+.collapse {
+  visibility: collapse;
+}
+.static {
+  position: static;
+}
+.fixed {
+  position: fixed;
+}
+.absolute {
+  position: absolute;
+}
+.relative {
+  position: relative;
+}
+.bottom-\[60px\] {
+  bottom: 60px;
+}
+.left-0 {
+  left: 0px;
+}
+.right-\[30px\] {
+  right: 30px;
+}
+.top-full {
+  top: 100%;
+}
+.isolate {
+  isolation: isolate;
+}
+.z-\[99\] {
+  z-index: 99;
+}
+.order-first {
+  order: -9999;
+}
+.order-last {
+  order: 9999;
+}
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+.-ml-px {
+  margin-left: -1px;
+}
+.-mr-px {
+  margin-right: -1px;
+}
+.mb-1 {
+  margin-bottom: 0.25rem;
+}
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+.me-1 {
+  margin-inline-end: 0.25rem;
+}
+.me-2 {
+  margin-inline-end: 0.5rem;
+}
+.me-3 {
+  margin-inline-end: 0.75rem;
+}
+.me-auto {
+  margin-inline-end: auto;
+}
+.ml-2 {
+  margin-left: 0.5rem;
+}
+.ml-px {
+  margin-left: 1px;
+}
+.mr-px {
+  margin-right: 1px;
+}
+.ms-1 {
+  margin-inline-start: 0.25rem;
+}
+.ms-2 {
+  margin-inline-start: 0.5rem;
+}
+.ms-auto {
+  margin-inline-start: auto;
+}
+.mt-1 {
+  margin-top: 0.25rem;
+}
+.mt-2 {
+  margin-top: 0.5rem;
+}
+.mt-8 {
+  margin-top: 2rem;
+}
+.block {
+  display: block;
+}
+.inline-block {
+  display: inline-block;
+}
+.inline {
+  display: inline;
+}
+.flex {
+  display: flex;
+}
+.inline-flex {
+  display: inline-flex;
+}
+.table {
+  display: table;
+}
+.grid {
+  display: grid;
+}
+.contents {
+  display: contents;
+}
+.hidden {
+  display: none;
+}
+.size-4 {
+  width: 1rem;
+  height: 1rem;
+}
+.size-5 {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.size-6 {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.size-8 {
+  width: 2rem;
+  height: 2rem;
+}
+.size-\[\%dpx\] {
+  width: %dpx;
+  height: %dpx;
+}
+.size-\[1em\] {
+  width: 1em;
+  height: 1em;
+}
+.size-full {
+  width: 100%;
+  height: 100%;
+}
+.h-0 {
+  height: 0px;
+}
+.h-\[\%spx\] {
+  height: %spx;
+}
+.h-\[42px\] {
+  height: 42px;
+}
+.w-\[\%spx\] {
+  width: %spx;
+}
+.w-\[42px\] {
+  width: 42px;
+}
+.w-auto {
+  width: auto;
+}
+.w-dvw {
+  width: 100dvw;
+}
+.w-full {
+  width: 100%;
+}
+.max-w-fit {
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+}
+.shrink-0 {
+  flex-shrink: 0;
+}
+.grow {
+  flex-grow: 1;
+}
+.grow-0 {
+  flex-grow: 0;
+}
+.basis-1\/2 {
+  flex-basis: 50%;
+}
+.basis-full {
+  flex-basis: 100%;
+}
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.flex-row {
+  flex-direction: row;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+.content-start {
+  align-content: flex-start;
+}
+.items-start {
+  align-items: flex-start;
+}
+.items-center {
+  align-items: center;
+}
+.items-baseline {
+  align-items: baseline;
+}
+.justify-start {
+  justify-content: flex-start;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.gap-1 {
+  gap: 0.25rem;
+}
+.gap-2 {
+  gap: 0.5rem;
+}
+.gap-3 {
+  gap: 0.75rem;
+}
+.gap-5 {
+  gap: 1.25rem;
+}
+.gap-x-4 {
+  -moz-column-gap: 1rem;
+       column-gap: 1rem;
+}
+.gap-x-8 {
+  -moz-column-gap: 2rem;
+       column-gap: 2rem;
+}
+.gap-y-1 {
+  row-gap: 0.25rem;
+}
+.overflow-auto {
+  overflow: auto;
+}
+.overflow-clip {
+  overflow: clip;
+}
+.overflow-x-hidden {
+  overflow-x: hidden;
+}
+.overflow-y-clip {
+  overflow-y: clip;
+}
+.overscroll-contain {
+  overscroll-behavior: contain;
+}
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hyphens-auto {
+  hyphens: auto;
+}
+.whitespace-nowrap {
+  white-space: nowrap;
+}
+.whitespace-pre {
+  white-space: pre;
+}
+.break-keep {
+  word-break: keep-all;
+}
+.rounded-2xl {
+  border-radius: 1rem;
+}
+.rounded-full {
+  border-radius: 9999px;
+}
+.rounded-md {
+  border-radius: 0.375rem;
+}
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+.border-t {
+  border-top-width: 1px;
+}
+.border-neso-deco2 {
+  border-color: var(--neso-deco2);
+}
+.bg-neso-bg3 {
+  background-color: var(--neso-bg3);
+}
+.bg-\[url\(\'\%s\'\)\] {
+  background-image: url('%s');
+}
+.bg-left {
+  background-position: left;
+}
+.bg-no-repeat {
+  background-repeat: no-repeat;
+}
+.fill-none {
+  fill: none;
+}
+.stroke-current {
+  stroke: currentColor;
+}
+.stroke-2 {
+  stroke-width: 2;
+}
+.object-cover {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.p-2 {
+  padding: 0.5rem;
+}
+.p-3 {
+  padding: 0.75rem;
+}
+.p-4 {
+  padding: 1rem;
+}
+.p-6 {
+  padding: 1.5rem;
+}
+.p-\[\.125em\] {
+  padding: .125em;
+}
+.p-\[12px\] {
+  padding: 12px;
+}
+.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+.px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.text-center {
+  text-align: center;
+}
+.text-start {
+  text-align: start;
+}
+.align-text-top {
+  vertical-align: text-top;
+}
+.align-super {
+  vertical-align: super;
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+.font-\[350\] {
+  font-weight: 350;
+}
+.font-bold {
+  font-weight: 700;
+}
+.font-medium {
+  font-weight: 500;
+}
+.font-semibold {
+  font-weight: 600;
+}
+.uppercase {
+  text-transform: uppercase;
+}
+.tracking-wider {
+  letter-spacing: 0.05em;
+}
+.text-neso-fg0 {
+  color: var(--neso-fg0);
+}
+.underline {
+  text-decoration-line: underline;
+}
+.decoration-current {
+  text-decoration-color: currentColor;
+}
+.ring {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.ring-neso-deco2 {
+  --tw-ring-color: var(--neso-deco2);
+}
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.transition-\[height\2c padding\] {
+  transition-property: height,padding;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.duration-500 {
+  transition-duration: 500ms;
+}
+.ease-in-out {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.text-neso-fg0 { color: var(--neso-fg0); }
+.bg-neso-bg3 { background-color: var(--neso-bg3); }
+.ring-neso-deco2 { --tw-ring-color: var(--neso-deco2); }
+.\[transition\:color_\.5s\2c visibility_\.5s\2c opacity_\.5s_linear\] {
+  transition: color .5s,visibility .5s,opacity .5s linear;
+}
+
+/* === Brand + Neso theme customizations === */
+
+/* === Utility classes === */
+
+/* === Components === */
+
+/* === Global layout === */
+body {
+  background-color: var(--neso-bg0);
+  color: var(--neso-fg0);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  font-family: 'Rubik','Open Sans','Noto Sans TC','Noto Sans SC',
+    -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,
+    Cantarell,'Helvetica Neue',sans-serif;
+  font-size: 16px;
+  min-height: 100vh;
+}
+
+.homepage {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background-color: var(--neso-bg0);
+  color: var(--neso-fg0);
+}
+
+footer {
+  margin-top: 2rem;
+  background-color: var(--neso-bg0);
+  color: var(--neso-fg3);
+  padding: 1rem 2rem;
+}
+
+footer .color-scheme-control { margin-top: 1rem; }
+
+/* === Header === */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--neso-deco2);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  padding: 1rem 2rem;
+}
+[data-color-scheme="dark"] .site-header {
+  background-color: #000000;
+  border-bottom: 1px solid var(--neso-deco2);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+@media (max-width: 768px) {
+  .site-header {
+    width: 100%;
+    margin: 0;
+    padding: 0.75rem 1rem; /* add top/bottom + left/right padding */
+  }
+  .site-nav {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* === Logo === */
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+.logo-link:hover { text-decoration: none; }
+.logo-image {
+  height: 48px;
+  width: auto;
+  margin-right: 0.5rem;
+  display: block;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.logo-text {
+  display: flex;
+  gap: 0.25rem;
+  font-family: 'Rubik', sans-serif;
+  font-size: 1.25rem;
+  text-transform: uppercase;
+}
+.logo-text .kar { font-weight: 900; }
+.logo-text .consulting { font-weight: 300; }
+
+/* === Navigation === */
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+.nav-item { position: relative; }
+.nav-item > a {
+  display: inline-block;
+  padding-bottom: 2px;
+}
+
+.menu-toggle {
+  font-size: 2rem; 
+  padding: 0.5rem 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    font-size: 2rem;
+    cursor: pointer;
+  }
+  .nav-list {
+    display: none;
+    flex-direction: column;
+    background: #eee;
+    padding: 1rem;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+  }
+  
+  .nav-item a {
+    display: block;
+    padding: 0.5rem 1rem;
+  }
+
+  .nav-list.open {
+    display: flex;
+  }
+}
+
+@media (min-width: 769px) {
+  .menu-toggle {
+    display: none;
+  }
+}
+
+
+/* Desktop nav */
+@media (min-width: 769px) {
+  .nav-list {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    position: static;
+    background: transparent;
+    padding: 0;
+  }
+}
+
+
+
+/* Dropdown submenu */
+.nav-submenu {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  background: var(--neso-bg3);
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,.15);
+  z-index: 50;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity .20s ease, transform .20s ease, visibility 0s linear .20s;
+  min-width: 200px;
+  white-space: nowrap;
+}
+.nav-item:hover > .nav-submenu,
+.nav-submenu:hover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  transition-delay: 0s;
+}
+.nav-submenu a {
+  display: block;
+  text-transform: capitalize;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding: 0.25rem 0.75rem;
+  text-decoration: none;
+  color: var(--neso-fg0);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.nav-submenu a:hover {
+  background-color: var(--neso-bg3);
+  color: var(--neso-deco1);
+}
+
+/* === Language switcher === */
+.lang-switcher {
+  display: flex;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.lang-switcher a {
+  font-size: 0.875rem;
+  color: var(--neso-fg3);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.lang-switcher a:hover { color: var(--neso-deco1); }
+
+/* === Responsive tweaks === */
+@media (max-width: 768px) {
+  .site-nav {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+}
+
+
+/* === Post List === */
+/* === Post List === */
+/* === Post List === */
+
+.post-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .post-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* === Post card === */
+
+.post-item {
+  display: block;
+  /* make the link behave like a card */
+  background: var(--neso-bg4);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  text-decoration: none;
+  /* remove underline from the whole card */
+  color: inherit;
+  height: 100%;
+}
+
+.post-item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px) scale(1.02);
+}
+
+
+
+.post-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.home-post-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.5rem 0;
+  color: var(--neso-fg0);
+}
+
+.home-post-title:lang(zh) {
+  line-height: 1.4;
+  /* looser line height for Chinese */
+  letter-spacing: 0.05em;
+}
+
+.post-summary {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--neso-fg2);
+  margin-bottom: 0.5rem;
+}
+
+.post-author {
+  font-size: 0.85rem;
+  color: var(--neso-fg3);
+  margin-bottom: 0.5rem;
+}
+
+.post-date {
+  font-size: 0.85rem;
+  color: var(--neso-fg3);
+}
+
+/* === Individual post page === */
+/* === Individual post page === */
+/* === Individual post page === */
+
+.page-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background-color: var(--neso-bg0);
+  color: var(--neso-fg0);
+}
+
+@media (max-width: 768px) {
+  .page-content {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.post-title {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.5rem 0;
+  color: var(--neso-fg0);
+}
+
+.post-title:lang(zh) {
+  line-height: 1.4;
+  /* looser line height for Chinese */
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 768px) {
+  .post-title {
+    font-size: 1.6rem;
+    /* slightly smaller on tablets/phones */
+  }
+}
+
+.post-featured-wrap {
+  background-color: #f5f5f5;
+  /* or var(--neso-bg3) */
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.post-featured {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin: 0 auto;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+
+.post-body {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-size: 1.05rem;
+  color: var(--neso-fg1);
+}
+
+.post-body h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--neso-fg0);
+  padding-left: 0;
+  text-indent: 0;
+}
+
+.post-body h2 .heading-link {
+  position: static;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.post-body p {
+  margin-bottom: 1rem;
+}
+
+/* === Single post meta line === */
+.single-post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  /* spacing between items */
+  font-size: 0.85rem;
+  color: var(--neso-fg3);
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+/* Author */
+.single-post-author {
+  font-weight: 500;
+  /* slightly stronger emphasis */
+  color: var(--neso-fg2);
+  /* darker than date for visibility */
+}
+
+/* Date */
+.single-post-date {
+  color: var(--neso-fg3);
+  /* lighter tone, secondary info */
+}
+
+/* Categories */
+.single-post-categories {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.single-post-categories a {
+  font-size: 0.8rem;
+  padding: 0.2rem 0.6rem;
+  background-color: var(--neso-bg4);
+  color: var(--neso-fg0);
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.single-post-categories a:hover {
+  background-color: var(--neso-accent);
+  color: #fff;
+}
+
+/* Tags (placed below post body, not in meta line) */
+.single-post-tags {
+  max-width: 800px;
+  margin: 1.5rem auto 0;
+  line-height: 1.4;
+  font-size: 0.9rem;
+  color: var(--neso-fg2);
+}
+
+.single-post-tags span {
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.single-post-tags a {
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  background-color: var(--neso-bg4);
+  color: var(--neso-fg0);
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.single-post-tags a:hover {
+  background-color: var(--neso-accent);
+  color: #fff;
+}
+
+
+
+/* === body text formatting === */
+/* === body text formatting === */
+/* === body text formatting === */
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 1.5rem 0 1rem;
+  color: var(--neso-fg0);
+}
+
+h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 1.2rem 0 0.8rem;
+  color: var(--neso-fg1);
+}
+
+h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 1rem 0 0.6rem;
+  color: var(--neso-fg2);
+}
+
+p {
+  line-height: 1.6;
+  margin: 0 0 1rem;
+  color: var(--neso-fg0);
+}
+
+strong {
+  font-weight: 700;
+  color: var(--neso-fg0);
+}
+
+/* Scoped link styling for article content */
+.post-body a:link,
+.post-body a:visited {
+  color: var(--neso-accent-dark);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.post-body a:hover,
+.post-body a:focus {
+  color: var(--neso-deco1);
+  text-decoration: underline;
+}
+
+
+
+.related-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  /* mobile: stack vertically */
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+}
+
+@media (min-width: 768px) {
+  .related-grid {
+    grid-template-columns: repeat(3, 1fr);
+    /* desktop: horizontal row */
+  }
+}
+
+/* Reuse homepage card styles but scoped */
+.related-card {
+  background: var(--neso-bg4);
+  /* same background as homepage cards */
+  border-radius: 0.5rem;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.related-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.related-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.related-title-small {
+  font-size: 1rem;
+  /* smaller than homepage titles */
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+}
+
+.related-date {
+  font-size: 0.875rem;
+  color: var(--neso-fg2);
+}
+
+.related-card.filler {
+  background: transparent;
+  box-shadow: none;
+}
+
+.cta-banner {
+  max-width: 800px;
+  margin: 2rem auto 0;
+  text-align: center;
+  font-size: 1rem;
+  color: var(--neso-fg2);
+}
+
+.cta-inline {
+  text-align: center;
+  /* centers inline-block children */
+  margin: 1rem 0 2rem;
+}
+
+.cta-inline a {
+  display: inline-block;
+  min-width: 200px;
+  /* makes the button wider */
+  text-align: center;
+  /* centers text inside the button */
+  padding: 0.75rem 1.5rem;
+  background-color: var(--neso-accent-dark);
+  color: #fff;
+  border: 2px solid var(--neso-accent);
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+}
+
+.cta-inline a:hover {
+  background-color: transparent;
+  color: var(--neso-accent);
+  border-color: var(--neso-accent-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* === single category page === */
+/* === single category page === */
+/* === single category page === */
+.category-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--neso-fg0);
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+  letter-spacing: 0.02em;
+  padding-bottom: 0.5rem;
+}
+
+
+/* === share buttons === */
+/* === share buttons === */
+/* === share buttons === */
+
+.share-section {
+  margin-bottom: 2rem;
+}
+
+.share-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--neso-fg2);
+  margin-bottom: 0.5rem;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+
+.share-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Light mode (default) */
+.share-icon {
+  width: 28px;
+  height: 28px;
+  display: inline-block;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+/* Dark mode: invert black PNGs to white */
+[data-color-scheme="dark"] .share-icon {
+  filter: invert(1) brightness(1.2);
+}
+
+/* Specific icons */
+.share-icon.facebook {
+  background-image: url('/images/icons/facebook.png');
+}
+
+.share-icon.linkedin {
+  background-image: url('/images/icons/linkedin.png');
+}
+
+.share-icon.whatsapp {
+  background-image: url('/images/icons/whatsapp.png');
+}
+
+.share-icon.email {
+  background-image: url('/images/icons/email.png');
+}
+
+.share-icon.copy {
+  background-image: url('/images/icons/link.png');
+}
+
+
+.share-icon:hover {
+  transform: scale(1.1);
+}
+
+
+
+
+.post-meta-grid {
+  max-width: 800px;
+  margin: 2rem auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+  border-top: 1px solid var(--neso-border);
+  padding-top: 2rem;
+  align-items: start;
+}
+
+.author-block {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.author-block img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.share-block {
+  text-align: left;
+}
+
+.get-in-touch .contact-banner {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: var(--neso-accent);
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+.author-block {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.author-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.author-name {
+  font-weight: 600;
+  margin: 0;
+}
+
+.author-role {
+  font-size: 0.9rem;
+  color: var(--neso-fg2);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.author-profile {
+  font-size: 0.85rem;
+  color: var(--neso-fg2);
+  margin: 0;
+}
+
+.after\:absolute::after {
+  content: var(--tw-content);
+  position: absolute;
+}
+
+.after\:inset-0::after {
+  content: var(--tw-content);
+  inset: 0px;
+}
+
+.after\:z-10::after {
+  content: var(--tw-content);
+  z-index: 10;
+}
+
+.after\:content-\[\'\'\]::after {
+  --tw-content: '';
+  content: var(--tw-content);
+}
+
+.last\:mb-0:last-child {
+  margin-bottom: 0px;
+}
+
+.last\:me-0:last-child {
+  margin-inline-end: 0px;
+}
+
+.last\:justify-center:last-child {
+  justify-content: center;
+}
+
+.hover\:bg-neso-bg3:hover {
+  background-color: var(--neso-bg3);
+}
+
+.hover\:underline:hover {
+  text-decoration-line: underline;
+}
+
+.hover\:bg-neso-bg3:hover { background-color: var(--neso-bg3); }
+
+.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.focus-visible\:bg-neso-bg3:focus-visible { background-color: var(--neso-bg3);
+}
+
+@media (min-width: 640px) {
+  .sm\:inline {
+    display: inline;
+  }
+}
+
+@media (min-width: 768px) {
+  .md\:pointer-events-auto {
+    pointer-events: auto;
+  }
+  .md\:static {
+    position: static;
+  }
+  .md\:order-last {
+    order: 9999;
+  }
+  .md\:my-auto {
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+  .md\:mt-auto {
+    margin-top: auto;
+  }
+  .md\:hidden {
+    display: none;
+  }
+  .md\:size-\[\%dpx\] {
+    width: %dpx;
+    height: %dpx;
+  }
+  .md\:h-auto {
+    height: auto;
+  }
+  .md\:w-\[180px\] {
+    width: 180px;
+  }
+  .md\:w-auto {
+    width: auto;
+  }
+  .md\:shrink-0 {
+    flex-shrink: 0;
+  }
+  .md\:grow-0 {
+    flex-grow: 0;
+  }
+  .md\:basis-1\/3 {
+    flex-basis: 33.333333%;
+  }
+  .md\:flex-row {
+    flex-direction: row;
+  }
+  .md\:justify-end {
+    justify-content: flex-end;
+  }
+  .md\:gap-x-4 {
+    -moz-column-gap: 1rem;
+         column-gap: 1rem;
+  }
+  .md\:gap-y-0 {
+    row-gap: 0px;
+  }
+  .md\:overflow-auto {
+    overflow: auto;
+  }
+  .md\:overscroll-auto {
+    overscroll-behavior: auto;
+  }
+  .md\:bg-transparent {
+    background-color: transparent;
+  }
+  .md\:p-5 {
+    padding: 1.25rem;
+  }
+  .md\:pe-1 {
+    padding-inline-end: 0.25rem;
+  }
+  .md\:ps-1 {
+    padding-inline-start: 0.25rem;
+  }
+  .md\:text-end {
+    text-align: end;
+  }
+  .md\:text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+  .md\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+  .md\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+  .md\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+  .md\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+.ltr\:hidden:where([dir="ltr"], [dir="ltr"] *) {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .md\:ltr\:block:where([dir="ltr"], [dir="ltr"] *) {
+    display: block;
+  }
+  .md\:ltr\:hidden:where([dir="ltr"], [dir="ltr"] *) {
+    display: none;
+  }
+}
+
+.rtl\:hidden:where([dir="rtl"], [dir="rtl"] *) {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .md\:rtl\:block:where([dir="rtl"], [dir="rtl"] *) {
+    display: block;
+  }
+  .md\:rtl\:hidden:where([dir="rtl"], [dir="rtl"] *) {
+    display: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .dark\:bg-\[url\(\'\%s\'\)\] {
+    background-image: url('%s');
+  }
+}
+
+.\[\&\.active\]\:bg-neso-bg3.active {
+  background-color: var(--neso-bg3);
+}
+
+.\[\&\.active\]\:text-neso-fg0.active { color: var(--neso-fg0);
+}
+
+.\[\&\.active\]\:bg-neso-bg3.active { background-color: var(--neso-bg3); }
+
+.\[\&\:\:before\]\:mx-2::before {
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+.\[\&\>span\]\:decoration-2>span {
+  text-decoration-thickness: 2px;
+}
+
+.\[\&_img\]\:mx-auto img {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.\[\&_img\]\:rounded-md img {
+  border-radius: 0.375rem;
+}
+
+.\[\&_img\]\:rounded-sm img {
+  border-radius: 0.125rem;
+}
+
+.\[\&_li_a\]\:text-xl li a {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+@media (min-width: 768px) {
+  .md\:\[\&_li_a\]\:text-base li a {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+}
+
+.\[\&_svg\]\:size-7 svg {
+  width: 1.75rem;
+  height: 1.75rem;
+}

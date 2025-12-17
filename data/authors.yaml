@@ -1,0 +1,17 @@
+paul_ma:
+  name: "Paul Ma"
+  image: "/images/authors/paul-ma.jpg"
+  role: "Consultant at Kar Consulting"
+  bio: "Specialist in staff training and retail operations."
+
+maino_cheng:
+  name: "Maino Cheng"
+  image: "/images/authors/maino-cheng.jpg"
+  role: "Consultant at Kar Consulting"
+  bio: "Business consultant and operational system designer."
+
+kar_team:
+  name: "Kar Consulting Team"
+  image: "/images/authors/kar-team.jpg"
+  role: "Consulting Team"
+  bio: "Collaborative team delivering retail and training solutions."

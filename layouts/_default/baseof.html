@@ -1,0 +1,147 @@
+{{- $min := "0.150.0" -}}
+{{- if lt hugo.Version $min -}}
+{{- errorf "This theme requires Hugo v%s or later." $min -}}
+{{- end -}}
+
+<!DOCTYPE html>
+
+{{- /* noJS - set data-color-scheme directly on the <html> tag so CSS can apply the intended color scheme. */}}
+{{- $forceColorScheme := site.Params.neso.force_color_scheme }}
+{{- if in (slice true "true") $forceColorScheme }}
+{{- $forceColorScheme = "system" }}
+{{- end }}
+{{- $explicitColorScheme := and $forceColorScheme (ne $forceColorScheme "system") }}
+
+<html lang="{{ site.Language.LanguageCode }}" dir="{{ site.Language.LanguageDirection | default " ltr" }}" {{- if
+    $explicitColorScheme }} data-color-scheme="{{- $forceColorScheme -}}" {{- end }}>
+
+<head>
+    {{- partial "include/head_start.html" . }}
+    {{ $styles := resources.Get "css/main.css" | postCSS }}
+    <link rel="stylesheet" href="{{ $styles.RelPermalink }}">
+    {{- partial "head/head.html" . }}
+    {{- partial "include/head_end.html" . }}
+</head>
+
+<body id="top">
+    {{- partial "include/body_start.html" . }}
+    {{- partial "header.html" . }} {{/* TODO: in-layout hooks */}}
+
+    <main class="pt-r-xl"> {{/* TODO: in-layout hooks */}}
+        {{- block "main" . }}
+        {{- end }}
+    </main>
+
+    {{- partialCached "footer.html" . }} {{/* TODO: in-layout hooks */}}
+    {{- partialCached "footer_js.html" . .Kind .Layout }}
+    {{- partial "include/body_end.html" . }}
+
+    <script>
+        (function () {
+            const STORAGE_KEY = 'color-scheme';
+            const root = document.documentElement;
+            const groups = Array.from(document.querySelectorAll('.color-scheme-control'));
+
+            if (!groups.length) return;
+
+            // Ensure radiogroup semantics exist
+            groups.forEach(group => {
+                group.setAttribute('role', 'radiogroup');
+                group.setAttribute('aria-label', group.getAttribute('aria-label') || 'Color scheme');
+                group.querySelectorAll('[data-color-scheme-option]').forEach(opt => {
+                    opt.setAttribute('role', 'radio');
+                    // Initialize aria-checked to false; script will set true for the active one
+                    if (!opt.hasAttribute('aria-checked')) opt.setAttribute('aria-checked', 'false');
+                });
+            });
+
+            // MatchMedia for system preference changes
+            const media = window.matchMedia('(prefers-color-scheme: dark)');
+            const onSystemChange = () => {
+                if (localStorage.getItem(STORAGE_KEY) === 'system') {
+                    reflectSystemTheme();
+                }
+            };
+            // Modern + legacy listeners
+            media.addEventListener?.('change', onSystemChange);
+            media.addListener && media.addListener(onSystemChange);
+
+            // Click wiring
+            groups.forEach(group => {
+                group.querySelectorAll('[data-color-scheme-option]').forEach(opt => {
+                    opt.addEventListener('click', () => {
+                        const scheme = opt.getAttribute('data-color-scheme-option');
+                        applyScheme(scheme);
+                    });
+                });
+            });
+
+            // Initial scheme
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (saved === 'light' || saved === 'dark' || saved === 'system') {
+                applyScheme(saved);
+            } else {
+                // Default to system when no saved choice
+                applyScheme('system');
+            }
+
+            // Apply explicit or system scheme
+            function applyScheme(scheme) {
+                if (scheme === 'system') {
+                    root.setAttribute('data-color-scheme', 'system');
+                    localStorage.setItem(STORAGE_KEY, 'system');
+                    updateActiveUI('system');
+                    reflectSystemTheme();
+                    return;
+                }
+                root.setAttribute('data-color-scheme', scheme);
+                localStorage.setItem(STORAGE_KEY, scheme);
+                updateActiveUI(scheme);
+                // Clear effective attribute when explicitly set
+                root.removeAttribute('data-color-scheme-effective');
+            }
+
+            // Reflect current OS theme when in system mode
+            function reflectSystemTheme() {
+                const prefersDark = media.matches;
+                // If your CSS uses [data-color-scheme-effective="dark|light"] when in system:
+                root.setAttribute('data-color-scheme-effective', prefersDark ? 'dark' : 'light');
+                // If you rely only on @media (prefers-color-scheme), you can skip this effective attribute.
+            }
+
+            // Update active state and aria across all controls
+            function updateActiveUI(scheme) {
+                groups.forEach(group => {
+                    group.querySelectorAll('[data-color-scheme-option]').forEach(opt => {
+                        const isActive = opt.getAttribute('data-color-scheme-option') === scheme;
+                        opt.classList.toggle('active', isActive);
+                        opt.setAttribute('aria-checked', isActive ? 'true' : 'false');
+                    });
+                });
+            }
+        })();
+    </script>
+
+    <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.querySelector('.menu-toggle');
+    const navList = document.querySelector('.nav-list');
+
+    console.log("Toggle:", toggle);
+    console.log("NavList:", navList);
+
+    if (toggle && navList) {
+      toggle.addEventListener('click', () => {
+        console.log("Hamburger clicked!");
+        navList.classList.toggle('open');
+      });
+    }
+  });
+</script>
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+{{- $outDir := site.Params.neso.assets.output_dir | default "assets" }}
+{{- $license := resources.Get "css/license.css" }}
+
+{{- $main := resources.Get "css/main.css" | postCSS }}
+{{- $style := (slice $license $main)
+              | resources.Concat (path.Join $outDir "css/style.css") }}
+
+{{- $forceColorScheme := (site.Params.neso.force_color_scheme | default false) }}
+{{- if in (slice true "true") $forceColorScheme }}
+    {{- $forceColorScheme = "system" }}
+{{- end }}
+{{- $explicitColorScheme := and $forceColorScheme (ne $forceColorScheme "system") }}
+
+{{- if not site.Params.neso.assets.disable_fingerprinting }}
+    {{- $style = $style | fingerprint }}
+    <link rel="stylesheet"
+          href="{{ $style.RelPermalink }}"
+          integrity="{{ $style.Data.Integrity }}"
+          crossorigin="anonymous">
+{{- else }}
+    <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{- end }}
+
+<noscript>
+    <style>
+        .color-scheme-control, .top-link { display: none !important; }
+    </style>
+</noscript>

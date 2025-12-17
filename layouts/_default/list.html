@@ -1,0 +1,25 @@
+{{ define "main" }}
+<main class="prose mx-auto p-6">
+  <h1>{{ .Title }}</h1>
+  {{ if .Content }}
+  <div class="mb-6">
+    {{ .Content }}
+  </div>
+  {{ end }}
+
+  <ul>
+    {{ range .Pages }}
+    {{ $a := index site.Data.authors .Params.author }}
+    <li>
+      <a href="{{ .RelPermalink }}" class="text-neso-fg0 hover:underline">
+        {{ .Title }}
+      </a>
+      {{ with $a }}
+      <p class="post-author text-sm text-neso-fg2">by {{ .name }}</p>
+      {{ end }}
+    </li>
+    {{ end }}
+  </ul>
+
+</main>
+{{ end }}

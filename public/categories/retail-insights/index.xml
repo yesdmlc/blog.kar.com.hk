@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Retail-Insights on Kar Consulting</title>
+        <link>http://localhost:1313/categories/retail-insights/</link>
+        <description>Recent content in Retail-Insights on Kar Consulting</description>
+        <generator>Hugo</generator>
+        <language>en</language>
+        <lastBuildDate>Mon, 15 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/categories/retail-insights/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>The Cost of Waiting: Recruitment and Pay Challenges in Hong Kong Retail</title>
+            <link>http://localhost:1313/the-cost-of-waiting/</link>
+            <pubDate>Mon, 15 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/the-cost-of-waiting/</guid>
+            <description>Hong Kong’s retail sector faces dual HR challenges: longer recruitment lead times and diverging compensation models. Luxury roles take longer to fill, while pay structures vary sharply across tiers. Culture and total rewards are now critical to retention.</description>
+        </item>
+        <item>
+            <title>Hong Kong Retail in 2026: Talent ROI Meets Labour Cost Pressure</title>
+            <link>http://localhost:1313/hk-retail-talent-costs-2026/</link>
+            <pubDate>Fri, 05 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/hk-retail-talent-costs-2026/</guid>
+            <description>Retailers in Hong Kong face a dual challenge: rising labour costs and the urgent need to invest in talent. Verified data shows how digital upskilling supports e-commerce growth, while cost pressures demand smarter HR strategies.</description>
+        </item>
+    </channel>
+</rss>

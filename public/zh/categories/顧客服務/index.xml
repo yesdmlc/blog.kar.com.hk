@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>顧客服務 on Kar Consulting Blog</title>
+        <link>http://localhost:1313/zh/categories/%E9%A1%A7%E5%AE%A2%E6%9C%8D%E5%8B%99/</link>
+        <description>Recent content in 顧客服務 on Kar Consulting Blog</description>
+        <generator>Hugo</generator>
+        <language>zh</language>
+        <lastBuildDate>Sun, 07 Dec 2025 00:00:00 +0800</lastBuildDate>
+        <atom:link href="http://localhost:1313/zh/categories/%E9%A1%A7%E5%AE%A2%E6%9C%8D%E5%8B%99/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>2026年值得效仿的12個優質顧客服務案例</title>
+            <link>http://localhost:1313/zh/posts/post-3/</link>
+            <pubDate>Sun, 07 Dec 2025 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/zh/posts/post-3/</guid>
+            <description>零售顧客服務是指在實體店、線上或電話中為顧客提供支持與協助。</description>
+        </item>
+    </channel>
+</rss>

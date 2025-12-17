@@ -1,0 +1,403 @@
+/*!
+ * Neso v0.1.0 (https://github.com/babeneso/hugo-neso/)
+ * Copyright (c) 2025 babeneso
+ * Licensed under MIT (https://github.com/babeneso/hugo-neso/blob/main/LICENSE)
+ */
+
+/* Tailwind base layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === Brand + Neso theme customizations === */
+@layer base {
+  :root {
+    /* Brand palette (light mode) */
+    --color-dark-brown: #3F3D36;
+    --color-gold-brown: #AC9C79;
+    --color-light-brown: #D8D2C0;
+    --color-card-light: #EDE9DF;
+
+    /* Map to Neso variables */
+    --neso-fg0: var(--color-dark-brown); /* main text */
+    --neso-bg0: var(--color-light-brown); /* base background */
+    --neso-bg3: #ffffff;                  /* card background */
+    --neso-bg4: var(--color-card-light); /* card lighter background */
+    --neso-deco1: var(--color-gold-brown);/* accent */
+    --neso-deco2: #b0a58a;                /* subtle border */
+    --neso-fg1: #555555;                  /* secondary text */
+    --neso-fg2: #777777;                  /* summary text */
+    --neso-fg3: #999999;                  /* meta text */
+  }
+
+  [data-color-scheme="dark"] {
+    /* Dark mode overrides */
+    --color-dark-brown: #EAE6DA; /* lighter text */
+    --color-gold-brown: #D1B97A; /* brighter accent */
+    --color-light-brown: #1C1B18;/* deep background */
+
+    --neso-fg0: var(--color-dark-brown);
+    --neso-bg0: var(--color-light-brown);
+    --neso-bg3: #2A2925;          /* card background */
+    --neso-deco1: var(--color-gold-brown);
+    --neso-deco2: #444444;
+    --neso-fg1: #cccccc;
+    --neso-fg2: #bbbbbb;
+    --neso-fg3: #999999;
+  }
+}
+
+/* === Utility classes === */
+@layer utilities {
+  .text-neso-fg0 { color: var(--neso-fg0); }
+  .bg-neso-bg3 { background-color: var(--neso-bg3); }
+  .ring-neso-deco2 { --tw-ring-color: var(--neso-deco2); }
+}
+
+/* === Components === */
+@layer components {
+  .color-scheme-control li.active {
+    @apply text-neso-fg0 bg-neso-bg3;
+  }
+}
+
+/* === Global layout === */
+body {
+  background-color: var(--neso-bg0);
+  color: var(--neso-fg0);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  font-family: 'Rubik', 'Open Sans', 'Noto Sans TC', 'Noto Sans SC',
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+    Cantarell, 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  min-height: 100vh;
+}
+
+.homepage {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background-color: var(--neso-bg0);
+  color: var(--neso-fg0);
+}
+
+footer {
+  margin-top: 2rem;
+  background-color: var(--neso-bg0);
+  color: var(--neso-fg3);
+  padding: 1rem 2rem;
+}
+
+/* === Header === */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--neso-deco2);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  padding: 1rem 2rem;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;   /* no underline by default */
+  color: inherit;
+}
+
+.logo-link:hover {
+  text-decoration: none;   /* prevent underline on hover */
+}
+
+.logo-image {
+  height: 48px;
+  width: auto;
+  margin-right: 0.5rem;
+  display: block;
+  object-fit: contain;
+}
+
+.logo-text {
+  display: flex;
+  gap: 0.25rem;
+  font-family: 'Rubik', sans-serif;
+  font-size: 1.25rem;
+  text-transform: uppercase;
+}
+
+.logo-text .kar {
+  font-weight: 900;
+}
+
+.logo-text .consulting {
+  font-weight: 300;
+}
+
+.page-nav {
+  display: block; /* visible by default on desktop */
+}
+
+
+/* === Navigation === */
+/* === Navigation === */
+/* === Navigation === */
+
+.nav-list {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-item > a {
+  display: inline-block;
+  padding-bottom: 2px; /* tiny buffer to avoid hover gap */
+}
+
+/* Dropdown submenu */
+.nav-submenu {
+  position: absolute;
+  left: 0;
+  top: 100%; /* directly under the trigger */
+  background: var(--neso-bg3);
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,.15);
+  z-index: 50;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity .20s ease, transform .20s ease, visibility 0s linear .20s;
+}
+
+/* Show submenu when hovering parent OR submenu itself */
+.nav-item:hover > .nav-submenu,
+.nav-submenu:hover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  transition-delay: 0s;
+}
+
+/* Submenu links */
+.nav-submenu a {
+  display: block;
+  text-transform: capitalize;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding: 0.25rem 0.75rem;
+  text-decoration: none;
+  color: var(--neso-fg0);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-submenu a:hover {
+  background-color: var(--neso-bg3);
+  color: var(--neso-deco1);
+}
+
+
+
+/* === Language switcher === */
+.lang-switcher {
+  display: flex;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.lang-switcher a {
+  font-size: 0.875rem;
+  color: var(--neso-fg3);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.lang-switcher a:hover { color: var(--neso-deco1); }
+
+/* === Responsive tweaks === */
+@media (max-width: 768px) {
+  .site-nav { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .nav-list { flex-direction: column; gap: 0.75rem; }
+}
+
+
+/* === Post List === */
+/* === Post List === */
+/* === Post List === */
+
+.post-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  align-items: stretch;
+}
+@media (min-width: 768px) {
+  .post-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* === Post card === */
+
+.post-item {
+  display: block;              /* make the link behave like a card */
+  background: var(--neso-bg4);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  text-decoration: none;       /* remove underline from the whole card */
+  color: inherit; 
+  height: 100%;             
+}
+
+.post-item:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transform: translateY(-2px) scale(1.02);
+}
+
+.post-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+
+.post-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.5rem 0;
+  color: var(--neso-fg0);
+}
+
+.post-title:lang(zh) {
+  line-height: 1.4;       /* looser line height for Chinese */
+  letter-spacing: 0.05em; 
+
+
+
+.post-summary {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--neso-fg2);
+  margin-bottom: 0.5rem;
+}
+
+.post-author {
+  font-size: 0.85rem;
+  color: var(--neso-fg3);
+  margin-bottom: 0.5rem;
+}
+
+.post-date {
+  font-size: 0.85rem;
+  color: var(--neso-fg3);
+}
+
+
+/* === Individual post page === */
+/* === Individual post page === */
+/* === Individual post page === */
+
+/* Page content wrapper */
+.page-content {
+  max-width: 900px; 
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background-color: var(--neso-bg0);
+  color: var(--neso-fg0);
+}
+
+/* Container for featured image */
+.post-featured-wrap {
+  background-color: #f5f5f5; /* or var(--neso-bg3) */
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Featured image itself */
+.post-featured {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px; /* optional */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15); /* optional */
+}
+
+
+
+
+
+.post-meta {
+  font-size: 0.9rem;
+  color: var(--neso-fg3);
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.post-body {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-size: 1.05rem;
+  color: var(--neso-fg1);
+}
+
+
+.post-body h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--neso-fg0);
+  padding-left: 0;
+  text-indent: 0; 
+}
+
+.post-body h2 .heading-link {
+  position: static;   /* don’t pull it out of flow */
+  margin-left: 0;     /* reset margin */
+  padding-left: 0;    /* reset padding */
+}
+
+
+.post-body p {
+  margin-bottom: 1rem;
+}
+
+/* === single category page === */
+/* === single category page === */
+/* === single category page === */
+.category-title {
+  font-size: 2rem;              /* larger than post titles */
+  font-weight: 700;             /* bold emphasis */
+  color: var(--neso-fg0);       /* main foreground color */
+  margin: 0 0 1.5rem 0;         /* spacing below heading */
+  text-align: center;           /* centered for balance */
+  letter-spacing: 0.02em;       /* subtle polish */
+  padding-bottom: 0.5rem;       /* space above underline */
+}

@@ -1,0 +1,32 @@
+baseURL = "http://localhost:1313/"
+languageCode = "en"
+title = "Kar Consulting"
+theme = "neso"
+
+# Enable multilingual support
+defaultContentLanguage = "en"
+
+[languages]
+  [languages.en]
+    weight = 1
+    contentDir = "content/en"
+    languageName = "ENG"
+
+  [languages."zh-tw"]
+    weight = 2
+    contentDir = "content/zh-tw"
+    languageName = "中文"
+
+    
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[taxonomies]
+  category = "categories"
+  tag      = "tags"
+
+[permalinks]
+posts = "/:slug/"
+

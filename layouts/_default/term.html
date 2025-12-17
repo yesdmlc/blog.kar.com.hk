@@ -1,0 +1,17 @@
+{{ define "main" }}
+<main class="page-content">
+  <h1>All Categories</h1>
+  <ul class="terms-list">
+    {{ range .Data.Terms.Alphabetical }}
+      <li>
+        <a href="{{ .Page.RelPermalink }}">
+          {{ .Name }}
+        </a>
+        <span class="term-count">({{ .Count }})</span>
+      </li>
+    {{ else }}
+      <li>No categories found.</li>
+    {{ end }}
+  </ul>
+</main>
+{{ end }}
